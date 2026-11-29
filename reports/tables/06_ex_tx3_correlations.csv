@@ -1,0 +1,20 @@
+﻿фича,корреляция с y
+lag28,0.736
+lag35,0.689
+lag42,0.627
+roll28_median,0.567
+roll28_mean,0.555
+roll56_mean,0.541
+is_weekend,0.522
+dow_sin,-0.51
+roll28_max,0.491
+dow,0.397
+snap,0.263
+roll28_std,0.24
+dow_cos,0.164
+trend28_56,0.104
+woy_cos,-0.097
+week_of_year,-0.074
+month,-0.054
+is_event,-0.05
+woy_sin,0.0
