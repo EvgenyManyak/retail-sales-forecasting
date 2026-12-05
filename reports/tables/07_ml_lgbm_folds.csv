@@ -1,0 +1,6 @@
+﻿фолд,модель,MAE,RMSE,"WAPE, %"
+1,LightGBM (direct-28),538.6,1078.1,10.1
+2,LightGBM (direct-28),520.6,663.6,8.5
+3,LightGBM (direct-28),457.7,574.6,7.1
+4,LightGBM (direct-28),317.2,409.3,4.9
+5,LightGBM (direct-28),267.5,313.8,4.2

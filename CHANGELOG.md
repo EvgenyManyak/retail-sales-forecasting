@@ -6,6 +6,16 @@
 
 ## [Unreleased]
 
+## [0.8.0] — 2026-12-05
+### Added
+- Ноутбук 07_ml_models.ipynb: LinearRegression и LightGBM (direct-28), backtesting 5 фолдов, сравнение с бейзлайнами этапа 5, feature importance
+- src/features.py: build_features() вынесена из ноутбука 06 — переиспользуемый код
+- Упражнение: ML-модели на TX_3 (4 модели, сводка, топ-фичи)
+- Артефакты: 07_ml_*, 07_ex_tx3_* в reports/
+
+### Changed
+- requirements.txt: добавлен lightgbm
+
 ## [0.7.0] — 2026-11-29
 ### Added
 - Ноутбук 06_features.ipynb: лаги (28/35/42), скользящие статистики со сдвигом 28, календарные и циклические признаки (sin/cos), сборка матрицы build_features()
